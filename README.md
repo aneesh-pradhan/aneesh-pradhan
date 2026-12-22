@@ -1,24 +1,32 @@
-# Aneesh Pradhan
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/banner-night.png">
+  <img src="images/banner-day.png" width="100%" alt="Aneesh Pradhan, lettered above a drawing of the Golden Gate Bridge in the raw mosaic of a camera sensor">
+</picture>
+</p>
 
-CS student at CSU East Bay, graduating May 2027, based in the San Francisco Bay Area.
-I work close to the hardware — Linux drivers, systems tools, and the software around them — and I'm looking for new-grad and intern SWE roles in systems, embedded, and infrastructure.
+I write Linux drivers, developer tools and native apps. I study computer science at Cal State East Bay, graduate in May 2027, and am looking for full-time work in backend, systems, full-stack or embedded.
 
-## Featured projects
+### [s5k4h8](https://github.com/aneesh-pradhan/s5k4h8), a Linux camera driver
 
-- **[ember](https://github.com/aneesh-pradhan/ember)** — Rust terminal coding agent for NVIDIA Nemotron on Nebius Token Factory; `/fix` reproduces a bug with a failing test, tries each strategy in its own git worktree, and does not touch the working tree until you approve.
-- **[ezwin](https://github.com/aneesh-pradhan/ezwin)** — Native Linux terminal tool that writes a UEFI-bootable Windows 11 USB from Microsoft hybrid ISOs, splitting `install.wim` into `install.swm` files at 3800 MiB so the image fits on FAT32.
-- **[jacOS](https://github.com/aneesh-pradhan/jacOS)** — Object-spatial hardware diagnostics for postmarketOS, written in Jac; device-tree phandles become typed edges (`SuppliedBy`, `ClockedBy`) that a walker traverses to a root cause.
-- **[s5k4h8](https://github.com/aneesh-pradhan/s5k4h8)** — Mainline Linux V4L2 sub-device driver for the Samsung S5K4H8 8MP sensor: 4-lane MIPI CSI-2 at 280 MHz, SGRBG10 output, developed for the Moto E4 (`perry`, MSM8917) and tested with mainline CAMSS.
+A mainline-style V4L2 driver for the 8-megapixel Samsung sensor in the Moto E4, with register tables adapted from Rockchip's GPL vendor driver. On the phone it captures full frames at about 24 fps and passes 46 of 46 `v4l2-compliance` tests.
 
-## Skills
+### [ember](https://github.com/aneesh-pradhan/ember), a coding agent that proves the bug first
 
-C, C++, Rust, Linux kernel (V4L2, device tree), LLVM/Clang, Jac
+Written in Rust for NVIDIA Nemotron. `/fix` starts with a test that fails, tries each repair in its own git worktree, and leaves your working tree alone until you approve the diff.
 
-## Contact
+### [jacOS](https://github.com/aneesh-pradhan/jacOS), a phone's hardware as a graph
 
-[LinkedIn](https://www.linkedin.com/in/aneeshpradhan)
+Why is the touchscreen dead? On the recorded test phone, jacOS builds a graph of 465 nodes and 732 connections from the device tree, then visits 19 nodes to find the power rail that is switched off.
 
-<!--
-apradhan.dev currently serves a domain parking page. Uncomment once the site is live:
-[apradhan.dev](https://apradhan.dev)
--->
+### [ezwin](https://github.com/aneesh-pradhan/ezwin), Windows installers written from Linux
+
+A C++26 terminal tool that turns Microsoft's ISO into a bootable Windows 11 USB, splitting the one file too large for FAT32.
+
+### Also
+
+[MathcadVCS](https://github.com/aneesh-pradhan/MathcadVCS) keeps version history for Mathcad 15. [Urchin](https://github.com/aneesh-pradhan/urchin) is a small language that compiles through LLVM. [Pop Score-Up](https://www.popscoreup.tech) tracks *pop'n music* scores on Android, with iOS in closed TestFlight.
+
+[aneeshpradhan@acm.org](mailto:aneeshpradhan@acm.org) · [LinkedIn](https://www.linkedin.com/in/aneeshpradhan)
+
+<sub>The banner is a drawing, shown as an S5K4H8 would record it: one colour per pixel.</sub>
